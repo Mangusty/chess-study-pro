@@ -1,0 +1,2 @@
+wood/       — recordings from "SFX Kit" by Wyzowl (npm @fastmotion/sfx), CC0 1.0 (public domain), see wood/LICENSE-CC0.txt
+piano/, nes/, sfx/, futuristic/ — Lichess sound sets by Enigmahack (github.com/Enigmahack), AGPLv3+ (lichess-org/lila COPYING.md)
